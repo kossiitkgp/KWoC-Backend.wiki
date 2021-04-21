@@ -24,6 +24,9 @@ With this, we can surely increase the speed of the code executed as it is guaran
 That means we can safely update the stats 10 times an hour or for every 6 mins.
 Note the speed of code will also be increased For each API request takes at a max of 500ms, that means for each project it takes at maximum of 1 second to fetch the data. Since the DB input output will be faster, we can expect a great increase in speed even with higher number of projects. And, we can keep the frequency of stats updation - for every 15 mins.
 
+**Stats Tables**
+In the stats table, we show commit count, PR count, lines of code count of both Project and Student. For every commit and PR saved in DB, we can increase the commit_count, PR_count, lines_of_code count fields in both Student row and Project Row. 
+
 ## Additional:-
 **Support for different branches**
 Last time very few projects had faced issues with stats, because their PRs were not merged in the `default` branch.  It is better to tell mentors to change their default branch at least for a month. But since we have no issue with speed and rate limit of API, we can extend support for commits merged in other branches too.
