@@ -1,3 +1,5 @@
+**NOTE: THIS IS NO LONGER RELEVANT SINCE THE CREATION OF STATS API v2 IN GO.**
+
 **Background**
 The file `generate_statistics.py` is a great script which has served stats for the 5 years. However, it has few drawbacks
 1. If fetches all the commits and pull requests every time it is called, without saving the data fetched the previous time.
